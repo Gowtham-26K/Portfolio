@@ -8,7 +8,7 @@ if ($_SERVER["REQUEST_METHOD"] == "POST") {
     $message = isset($_POST['message']) ? strip_tags(trim($_POST['message'])) : "";
 
     // Send email to you
-    $to = "gowthamnithyanandam6@gmail.com";
+    $to = "gowthamkofficial2007@gmail.com";
     $email_subject = "Portfolio Contact: $subject";
     $email_body = "You have received a new message from your portfolio contact form.\n\n".
                   "Name: $name\n".
